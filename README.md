@@ -19,6 +19,34 @@ neural network reaches about 0.65. This reduces the review of a full match to ab
 
 ## Usage
 
+The trained models are provided, so you can reuse them or train the models yourself:
+
+```
+                 0. Install dependencies
+                 1. Get the data
+                 2. Segments, labels, features
+                 3. Apply the rules
+                            |
+            +---------------+---------------+
+            |                               |
+   REUSE SAVED MODELS              TRAIN MODELS YOURSELF
+            |                               |
+ 4. Copy the trained models         (skip step 4)
+            |                               |
+ 5. Only the coverIoU graphs        5. All graphs, pretraining
+    (only needed for step 7)                |
+            |                               |
+ 6. Only the report:                6. run_all_models.sh
+    compare_models.py report                |
+            |                               |
+            +---------------+---------------+
+                            |
+                 7. Follow-up analyses (optional)
+                 8. New match (with saved models: needs only 0-4)
+```
+
+Do not run `run_all_models.sh` after step 4, unless you want to replace the provided predictions.
+
 ### 0. Install dependencies
 
 The experiments ran with Python 3.12 in six conda environments. The exact versions are in `requirements/<env>.txt`:
