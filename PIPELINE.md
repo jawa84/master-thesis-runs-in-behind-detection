@@ -157,11 +157,3 @@ One row is one run:
 
 Look at `plausibility.txt` first. `feature columns missing` and `drift flags` should both say `none`. Otherwise the input
 probably differs from the training data, for example in its units, positions or playing direction.
-
-## Limits
-
-- On the four annotated matches, the proposals at the F1 point had a precision of about 0.58 and a recall of about 0.76.
-  Expect false proposals and missed runs, and check the results before you use them.
-- The models were trained on four matches of the first and second Bundesliga. Other competitions were not tested.
-- The pipeline keeps a fixed share of the candidates. The number of proposals therefore says little about how many runs
-  in behind a match really had.
