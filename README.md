@@ -1,7 +1,5 @@
 # Automated Detection of Runs in Behind from Positional Tracking Data
- 
-This repository contains the code of the master's thesis "**TODO: thesis title**" (**TODO: author, year**).
- 
+  
 ## Overview
  
 Standard match data in football record on-ball actions, such as passes and shots, but not the runs that players make
