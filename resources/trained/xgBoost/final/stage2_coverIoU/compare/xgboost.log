@@ -1,0 +1,5 @@
+[xgboost] 2338 candidates, 363 GT, 132 features
+[xgboost] J03WOH done in 1030s {'max_depth': 4, 'learning_rate': 0.03, 'n_estimators': 400, 'min_child_weight': 1, 'scale_pos_weight': 'sqrt'}
+[xgboost] J03WMX done in 1031s {'max_depth': 2, 'learning_rate': 0.1, 'n_estimators': 800, 'min_child_weight': 5, 'scale_pos_weight': 'ratio'}
+[xgboost] J03WN1 done in 1273s {'max_depth': 4, 'learning_rate': 0.03, 'n_estimators': 400, 'min_child_weight': 5, 'scale_pos_weight': 'sqrt'}
+[xgboost] J03WQQ done in 1280s {'max_depth': 3, 'learning_rate': 0.1, 'n_estimators': 200, 'min_child_weight': 1, 'scale_pos_weight': 'sqrt'}

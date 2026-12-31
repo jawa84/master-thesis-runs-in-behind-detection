@@ -1,0 +1,17 @@
+# Environment "xgboost" (Python 3.12.13).
+# Labels, rules, XGBoost, evaluation and reports, follow-up analyses:
+#   src_utils/relabel_gt.py, src_features/test_duplicates.py
+#   src_rule_based/klemp_et_al/rules_lowestfn.py, rules_highestprec.py and the other scripts in analysis/
+#   src_rule_based/forcher_et_al/forcher_eval.py
+#   src_tabular/xgboost_classifier.py, compare_models.py (predict xgboost, report), false_positive_review.py,
+#     xgboost_importance.py, no_prefilter_eval.py, balanced_accuracy.py, seed_match_spread.py,
+#     deep_tabular.py report, one_se_rule.py, random_baselines.py, error_analysis.py,
+#     sensitivity_grid.py, merge_effect.py, error_profile.py
+#   src_pipeline/heldout_proposals.py, step2_rules.py, step3a_tabular.py xgboost, step4_output.py, step5_report.py
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.0
+matplotlib==3.11.1
+seaborn==0.13.2
+xgboost==3.4.1

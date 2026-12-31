@@ -1,0 +1,20 @@
+{
+  "_comment": "Settings of the pipeline. models: the two-model ensemble with the highest mean inner-fold run-level F1 under the coverIoU labels. keep_share: share of the candidates kept on the held-out matches at each operating point (f1: inner-fold F1 threshold; recall80/90/95: segment-recall targets of the inner folds). gnn_params: [epochs, learning rate] of the final GNN, the setting chosen most often by the inner folds.",
+  "matching": "coverIoU",
+  "models": [
+    "tabpfn",
+    "gnn_all_pre_tuned"
+  ],
+  "keep_share": {
+    "f1": 0.2117,
+    "recall80": 0.2622,
+    "recall90": 0.3777,
+    "recall95": 0.4654
+  },
+  "gnn_params": {
+    "gnn_all_pre_tuned": [
+      20,
+      0.001
+    ]
+  }
+}

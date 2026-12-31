@@ -1,0 +1,9 @@
+line-length = 120
+target-version = "py312"
+# Copied unchanged from the upstream repository.
+extend-exclude = ["src_discretization/discretisation.py"]
+
+[lint]
+select = ["E", "F", "W", "I"]
+# The scripts add their sibling folders to sys.path before importing them.
+ignore = ["E402"]

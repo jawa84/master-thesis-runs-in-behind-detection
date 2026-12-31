@@ -1,0 +1,36 @@
+[gnn_all_tab] J03WOH done in 2064s 
+[gnn_all_tab] J03WMX done in 2089s 
+[gnn_all_tab] J03WN1 done in 2272s 
+[gnn_all_tab] J03WQQ done in 2337s 
+[gnn] J03WOH done in 573s 
+[gnn] J03WMX done in 593s 
+[gnn] J03WN1 done in 644s 
+[gnn] J03WQQ done in 689s 
+[gnn_all] J03WMX done in 2413s 
+[gnn_all] J03WOH done in 2453s 
+[gnn_all] J03WN1 done in 2796s 
+[gnn_all] J03WQQ done in 3008s 
+[gnn_all_pre] J03WMX done in 2415s 
+[gnn_all_pre] J03WOH done in 2569s 
+[gnn_all_pre] J03WN1 done in 2925s 
+[gnn_all_pre] J03WQQ done in 2985s 
+[gnn_all_pre_tuned] J03WMX inner AP 0.469 for {'epochs': 10, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WOH inner AP 0.499 for {'epochs': 10, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WN1 inner AP 0.414 for {'epochs': 10, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WQQ inner AP 0.433 for {'epochs': 10, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WMX inner AP 0.420 for {'epochs': 10, 'lr': 0.0003}
+[gnn_all_pre_tuned] J03WOH inner AP 0.434 for {'epochs': 10, 'lr': 0.0003}
+[gnn_all_pre_tuned] J03WN1 inner AP 0.352 for {'epochs': 10, 'lr': 0.0003}
+[gnn_all_pre_tuned] J03WQQ inner AP 0.373 for {'epochs': 10, 'lr': 0.0003}
+[gnn_all_pre_tuned] J03WMX inner AP 0.510 for {'epochs': 20, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WOH inner AP 0.512 for {'epochs': 20, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WN1 inner AP 0.418 for {'epochs': 20, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WQQ inner AP 0.444 for {'epochs': 20, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WMX inner AP 0.434 for {'epochs': 20, 'lr': 0.0003}
+[gnn_all_pre_tuned] J03WOH inner AP 0.472 for {'epochs': 20, 'lr': 0.0003}
+[gnn_all_pre_tuned] J03WN1 inner AP 0.394 for {'epochs': 20, 'lr': 0.0003}
+[gnn_all_pre_tuned] J03WMX done in 12070s {'epochs': 20, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WOH done in 11649s {'epochs': 20, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WQQ inner AP 0.392 for {'epochs': 20, 'lr': 0.0003}
+[gnn_all_pre_tuned] J03WN1 done in 13130s {'epochs': 20, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WQQ done in 13269s {'epochs': 20, 'lr': 0.001}

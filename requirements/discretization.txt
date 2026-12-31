@@ -1,0 +1,15 @@
+# Environment "discretization" (Python 3.12.13).
+# Data, segments and features, graph construction, Forcher et al. baseline, trajectory plots:
+#   src_utils/download_idsse.py, src_utils/write_segments.py
+#   src_features/features/features_all.py, src_features/validate_possession.py
+#   src_rule_based/forcher_et_al/forcher_rules.py
+#   src_rule_based/klemp_et_al/analysis/ball_alive_variants.py, discretization_cuts.py
+#   src_GNN/build_graphs.py, src_GNN/build_pretrain_graphs.py
+#   src_pipeline/step1_segments.py, step3b_graphs.py, plot_trajectories.py
+floodlight==1.2.0
+lxml==5.4.0
+numpy==2.5.1
+pandas==2.3.3
+scipy==1.18.0
+scikit-learn==1.9.1
+matplotlib==3.11.1

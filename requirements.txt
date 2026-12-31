@@ -1,0 +1,19 @@
+# Requirements of the experiments, one file per conda environment in requirements/.
+#
+# The steps need six environments because their pinned versions conflict: floodlight (discretization, features)
+# needs pandas < 3 and ran with pandas 2.3.3, like TabPFN, while the other steps ran with pandas 3.0 or 3.1, and
+# the models use three torch builds (2.14.0, 2.14.1, 2.15.0). The results of the thesis were reproduced with these
+# environments; a single environment with all packages was not tested.
+#
+#   discretization: data download, segments, features, graphs, Forcher et al. baseline, trajectory plots
+#   xgboost: labels, rules, XGBoost, evaluation, reports, follow-up analyses, pipeline
+#   tabpfn: TabPFN
+#   tabicl: TabICL
+#   gnn: GNN pretraining and training
+#   tabNet: deep tabular baselines (MLP, FT-Transformer)
+#
+# Each file lists the scripts that run in its environment. Install the torch build that matches your CUDA version
+# first (https://pytorch.org), then for example:
+#   conda create -n xgboost python=3.12
+#   conda activate xgboost
+#   pip install -r requirements/xgboost.txt

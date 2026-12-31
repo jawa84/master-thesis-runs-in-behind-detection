@@ -1,0 +1,36 @@
+[gnn_all_tab] J03WOH done in 2043s 
+[gnn_all_tab] J03WMX done in 2066s 
+[gnn_all_tab] J03WN1 done in 2260s 
+[gnn_all_tab] J03WQQ done in 2326s 
+[gnn] J03WOH done in 550s 
+[gnn] J03WMX done in 570s 
+[gnn] J03WN1 done in 622s 
+[gnn] J03WQQ done in 662s 
+[gnn_all] J03WMX done in 2058s 
+[gnn_all] J03WOH done in 2071s 
+[gnn_all] J03WN1 done in 2418s 
+[gnn_all] J03WQQ done in 2588s 
+[gnn_all_pre] J03WMX done in 1962s 
+[gnn_all_pre] J03WOH done in 2169s 
+[gnn_all_pre] J03WN1 done in 2568s 
+[gnn_all_pre] J03WQQ done in 2577s 
+[gnn_all_pre_tuned] J03WMX inner AP 0.574 for {'epochs': 10, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WOH inner AP 0.612 for {'epochs': 10, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WN1 inner AP 0.540 for {'epochs': 10, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WMX inner AP 0.492 for {'epochs': 10, 'lr': 0.0003}
+[gnn_all_pre_tuned] J03WQQ inner AP 0.561 for {'epochs': 10, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WOH inner AP 0.529 for {'epochs': 10, 'lr': 0.0003}
+[gnn_all_pre_tuned] J03WN1 inner AP 0.479 for {'epochs': 10, 'lr': 0.0003}
+[gnn_all_pre_tuned] J03WQQ inner AP 0.495 for {'epochs': 10, 'lr': 0.0003}
+[gnn_all_pre_tuned] J03WMX inner AP 0.594 for {'epochs': 20, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WOH inner AP 0.614 for {'epochs': 20, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WN1 inner AP 0.525 for {'epochs': 20, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WQQ inner AP 0.590 for {'epochs': 20, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WMX inner AP 0.552 for {'epochs': 20, 'lr': 0.0003}
+[gnn_all_pre_tuned] J03WOH inner AP 0.582 for {'epochs': 20, 'lr': 0.0003}
+[gnn_all_pre_tuned] J03WN1 inner AP 0.534 for {'epochs': 20, 'lr': 0.0003}
+[gnn_all_pre_tuned] J03WMX done in 9704s {'epochs': 20, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WOH done in 9314s {'epochs': 20, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WN1 done in 9955s {'epochs': 10, 'lr': 0.001}
+[gnn_all_pre_tuned] J03WQQ inner AP 0.530 for {'epochs': 20, 'lr': 0.0003}
+[gnn_all_pre_tuned] J03WQQ done in 10273s {'epochs': 20, 'lr': 0.001}

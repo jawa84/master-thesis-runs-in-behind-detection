@@ -1,0 +1,32 @@
+Random baselines, run level, GT 310 annotations, 30 draws stratified by match, seed 0.
+Pools (segments): all 258534, moving 25336, candidates 2338
+
+RQ1 pre-filter rules [in-sample], 2338 segments: events 1617, found 306/310, P 0.189 R 0.987 F1 0.318
+    random (all       ): events  2315.0, found    6.2 +-  2.4, P 0.003 R 0.020 +- 0.008 F1 0.005 +- 0.002  | lift F1 67.6x
+    random (moving    ): events  2207.3, found   53.1 +-  7.4, P 0.024 R 0.171 +- 0.024 F1 0.042 +- 0.006  | lift F1 7.5x
+RQ2 standalone rules [in-sample], 807 segments: events 774, found 259/310, P 0.335 R 0.835 F1 0.478
+    random (all       ): events   803.9, found    1.9 +-  1.4, P 0.002 R 0.006 +- 0.005 F1 0.003 +- 0.003  | lift F1 137.7x
+    random (moving    ): events   791.9, found   19.4 +-  5.1, P 0.025 R 0.063 +- 0.017 F1 0.035 +- 0.009  | lift F1 13.6x
+RQ2 standalone rules (held-out) [held-out], 953 segments: events 783, found 251/310, P 0.321 R 0.810 F1 0.459
+    random (all       ): events   949.3, found    2.6 +-  1.5, P 0.003 R 0.008 +- 0.005 F1 0.004 +- 0.002  | lift F1 112.7x
+    random (moving    ): events   931.4, found   23.0 +-  4.5, P 0.025 R 0.074 +- 0.015 F1 0.037 +- 0.007  | lift F1 12.4x
+RQ3 final ensemble @ f1 [held-out], 495 segments: events 407, found 236/310, P 0.580 R 0.761 F1 0.658
+    random (candidates): events   461.8, found   89.6 +-  8.4, P 0.194 R 0.289 +- 0.027 F1 0.232 +- 0.022  | lift F1 2.8x
+    random (moving    ): events   488.9, found   12.3 +-  3.2, P 0.025 R 0.040 +- 0.010 F1 0.031 +- 0.008  | lift F1 21.4x
+    random (all       ): events   493.9, found    1.2 +-  0.8, P 0.002 R 0.004 +- 0.003 F1 0.003 +- 0.002  | lift F1 226.9x
+RQ3 final ensemble @ recall80 [held-out], 613 segments: events 489, found 245/310, P 0.501 R 0.790 F1 0.613
+    random (candidates): events   561.4, found  107.8 +-  6.6, P 0.192 R 0.348 +- 0.021 F1 0.247 +- 0.015  | lift F1 2.5x
+    random (moving    ): events   603.7, found   14.9 +-  3.7, P 0.025 R 0.048 +- 0.012 F1 0.033 +- 0.008  | lift F1 18.8x
+    random (all       ): events   611.5, found    1.9 +-  1.4, P 0.003 R 0.006 +- 0.005 F1 0.004 +- 0.003  | lift F1 151.4x
+RQ3 final ensemble @ recall90 [held-out], 883 segments: events 668, found 274/310, P 0.410 R 0.884 F1 0.560
+    random (candidates): events   776.2, found  146.1 +-  9.5, P 0.188 R 0.471 +- 0.031 F1 0.269 +- 0.018  | lift F1 2.1x
+    random (moving    ): events   863.6, found   21.2 +-  3.9, P 0.025 R 0.068 +- 0.013 F1 0.036 +- 0.007  | lift F1 15.5x
+    random (all       ): events   879.7, found    2.5 +-  1.4, P 0.003 R 0.008 +- 0.005 F1 0.004 +- 0.002  | lift F1 135.1x
+RQ3 final ensemble @ recall95 [held-out], 1088 segments: events 798, found 288/310, P 0.361 R 0.929 F1 0.520
+    random (candidates): events   931.2, found  178.0 +-  6.0, P 0.191 R 0.574 +- 0.019 F1 0.287 +- 0.008  | lift F1 1.8x
+    random (moving    ): events  1057.7, found   25.0 +-  6.2, P 0.024 R 0.081 +- 0.020 F1 0.037 +- 0.009  | lift F1 14.2x
+    random (all       ): events  1082.7, found    3.2 +-  2.1, P 0.003 R 0.010 +- 0.007 F1 0.005 +- 0.003  | lift F1 112.0x
+
+review everything (all segments, no merge): recall 0.997 (309/310 annotations have a segment), 258534 segments
+predict nothing: recall 0, F1 0
+AP on held-out candidates (segment level): final ensemble 0.680, random 0.163 +- 0.008, prevalence 0.162

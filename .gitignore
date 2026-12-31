@@ -1,0 +1,6 @@
+# Downloaded data (IDSSE dataset) and all derived results are not part of the repository
+data/
+__pycache__/
+*.pyc
+catboost_info/
+.ruff_cache/

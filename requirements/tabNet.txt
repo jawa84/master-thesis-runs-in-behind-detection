@@ -1,0 +1,7 @@
+# Environment "tabNet" (Python 3.12.14). Deep tabular baselines (MLP, FT-Transformer), plain PyTorch.
+# torch build: 2.14.0+cu130.
+#   src_tabular/deep_tabular.py predict (run_deep_tabular.sh)
+numpy==2.5.3
+pandas==3.0.6
+scikit-learn==1.9.1
+torch==2.14.0

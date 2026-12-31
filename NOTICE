@@ -1,0 +1,22 @@
+Third-party parts of this repository
+
+TabPFN-3.5
+  resources/trained/pipeline/models/coverIoU/tabpfn.tabpfn_fit is the fitted state of a TabPFN classifier. It contains
+  the preprocessed training candidates and the settings, not the model weights. The weights are downloaded separately
+  under their own license: https://huggingface.co/Prior-Labs/tabpfn_3_5/blob/main/LICENSE
+
+  The TABPFN-3.5 Model is licensed by Prior Labs GmbH under the TABPFN-3.5 Non-Commercial License.
+  Copyright © Prior Labs GmbH 2026.
+  THE SERVICES ARE PROVIDED FREE OF CHARGE: COMPANY SHALL NOT BE LIABLE FOR DAMAGES RESULTING FROM SLIGHT NEGLIGENCE.
+  LIABILITY FOR GROSS NEGLIGENCE AND INTENTIONAL MISCONDUCT REMAINS UNAFFECTED.
+
+  The predictions of TabPFN in resources/trained and resources/reference_results may be used for non-commercial
+  purposes only.
+
+IDSSE dataset
+  The provided models, predictions and annotations are derived from the public IDSSE dataset: Bassek, Rein, Weber &
+  Memmert (2025), Scientific Data, https://doi.org/10.1038/s41597-025-04505-y, license CC BY 4.0
+  (https://creativecommons.org/licenses/by/4.0/). Changes: segments, features and model scores computed from the data.
+
+Discretization
+  src_discretization/discretisation.py is copied from https://github.com/maxk92/runs-in-behind (commit 53b3396).

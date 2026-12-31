@@ -1,0 +1,44 @@
+{
+  "J03WMX": {
+    "Home": {
+      "firstHalf": "right_to_left",
+      "secondHalf": "left_to_right"
+    }
+  },
+  "J03WN1": {
+    "Home": {
+      "firstHalf": "right_to_left",
+      "secondHalf": "left_to_right"
+    }
+  },
+  "J03WPY": {
+    "Home": {
+      "firstHalf": "right_to_left",
+      "secondHalf": "left_to_right"
+    }
+  },
+  "J03WOH": {
+    "Home": {
+      "firstHalf": "right_to_left",
+      "secondHalf": "left_to_right"
+    }
+  },
+  "J03WQQ": {
+    "Home": {
+      "firstHalf": "right_to_left",
+      "secondHalf": "left_to_right"
+    }
+  },
+  "J03WOY": {
+    "Home": {
+      "firstHalf": "right_to_left",
+      "secondHalf": "left_to_right"
+    }
+  },
+  "J03WR9": {
+    "Home": {
+      "firstHalf": "left_to_right",
+      "secondHalf": "right_to_left"
+    }
+  }
+}

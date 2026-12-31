@@ -1,0 +1,8 @@
+# Environment "gnn" (Python 3.12.16). GNN pretraining and training, plain PyTorch. torch build: 2.15.0+cu132.
+#   src_GNN/pretrain.py, train.py, importance.py, seed_spread_gnn.py, no_prefilter_score_gnn.py
+#   src_pipeline/step3c_gnn.py
+numpy==2.5.4
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1
+torch==2.15.0

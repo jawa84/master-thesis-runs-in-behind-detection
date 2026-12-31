@@ -1,0 +1,9 @@
+# Environment "tabicl" (Python 3.12.15). TabICL, checkpoint tabicl-classifier-v2-20260212. torch build: 2.14.1+cu130.
+#   src_tabular/compare_models.py predict tabicl
+#   src_pipeline/step3a_tabular.py tabicl
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+torch==2.14.1
+tabicl==2.2.0

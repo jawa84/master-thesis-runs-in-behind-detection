@@ -1,0 +1,39 @@
+model,f1,precision,recall,events,found,inner_f1_mean
+xgboost,0.5743,0.4738,0.729,477,226,0.5569
+tabpfn,0.6049,0.5422,0.6839,391,212,0.6008
+tabicl,0.5836,0.5349,0.6419,372,199,0.5984
+gnn,0.5829,0.487,0.7258,462,225,0.5766
+gnn_all,0.5779,0.4921,0.7,441,217,0.5862
+gnn_all_tab,0.5586,0.4835,0.6613,424,205,0.5594
+gnn_all_pre,0.623,0.5789,0.6742,361,209,0.5992
+gnn_all_pre_tuned,0.617,0.5642,0.6806,374,211,0.6133
+ensemble xgboost + tabpfn,0.6127,0.555,0.6839,382,212,0.5889
+ensemble xgboost + tabicl,0.5831,0.5483,0.6226,352,193,0.5839
+ensemble xgboost + gnn,0.5757,0.4953,0.6871,430,213,0.6043
+ensemble xgboost + gnn_all,0.5928,0.5194,0.6903,412,214,0.6081
+ensemble xgboost + gnn_all_tab,0.5506,0.4936,0.6226,391,193,0.5831
+ensemble xgboost + gnn_all_pre,0.6408,0.5956,0.6935,361,215,0.6157
+ensemble xgboost + gnn_all_pre_tuned,0.642,0.5736,0.729,394,226,0.6169
+ensemble tabpfn + tabicl,0.5937,0.5365,0.6645,384,206,0.6037
+ensemble tabpfn + gnn,0.6138,0.5547,0.6871,384,213,0.6191
+ensemble tabpfn + gnn_all,0.6568,0.6066,0.7161,366,222,0.6276
+ensemble tabpfn + gnn_all_tab,0.5997,0.5078,0.7323,447,227,0.5936
+ensemble tabpfn + gnn_all_pre,0.6432,0.5714,0.7355,399,228,0.6293
+ensemble tabpfn + gnn_all_pre_tuned,0.6583,0.5799,0.7613,407,236,0.631
+ensemble tabicl + gnn,0.6048,0.5642,0.6516,358,202,0.6142
+ensemble tabicl + gnn_all,0.6405,0.5836,0.7097,377,220,0.6294
+ensemble tabicl + gnn_all_tab,0.5848,0.5108,0.6839,415,212,0.5967
+ensemble tabicl + gnn_all_pre,0.6657,0.6293,0.7065,348,219,0.6233
+ensemble tabicl + gnn_all_pre_tuned,0.6618,0.6059,0.729,373,226,0.6305
+ensemble gnn + gnn_all,0.5901,0.4956,0.729,456,226,0.5891
+ensemble gnn + gnn_all_tab,0.6182,0.5536,0.7,392,217,0.6147
+ensemble gnn + gnn_all_pre,0.6215,0.5435,0.7258,414,225,0.6083
+ensemble gnn + gnn_all_pre_tuned,0.6197,0.5687,0.6806,371,211,0.6191
+ensemble gnn_all + gnn_all_tab,0.6071,0.5122,0.7452,451,231,0.6146
+ensemble gnn_all + gnn_all_pre,0.6514,0.6192,0.6871,344,213,0.607
+ensemble gnn_all + gnn_all_pre_tuned,0.658,0.5974,0.7323,380,227,0.6147
+ensemble gnn_all_tab + gnn_all_pre,0.6416,0.5651,0.7419,407,230,0.6168
+ensemble gnn_all_tab + gnn_all_pre_tuned,0.6326,0.5531,0.7387,414,229,0.6166
+ensemble gnn_all_pre + gnn_all_pre_tuned,0.6471,0.5946,0.7097,370,220,0.6112
+ensemble xgboost + tabpfn + tabicl + gnn + gnn_all + gnn_all_tab + gnn_all_pre + gnn_all_pre_tuned,0.6453,0.6134,0.6806,344,211,0.6337
+"SELECTED BY INNER FOLDS (J03WMX: ensemble tabpfn + gnn_all_pre, J03WN1: ensemble tabicl + gnn_all, J03WOH: ensemble tabicl + gnn_all_pre_tuned, J03WQQ: ensemble xgboost + tabpfn + tabicl + gnn + gnn_all + gnn_all_tab + gnn_all_pre + gnn_all_pre_tuned)",0.6503,0.589,0.7258,382,225,

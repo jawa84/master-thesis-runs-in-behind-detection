@@ -1,0 +1,457 @@
+GT matching: overlap. Segment-level GT counted as GT segments.
+Candidates: 2338 runs, 273 of 310 GT (FN below includes the 37 GT lost by the rules)
+Run level: kept segments of one player that are direct neighbours or have a dropped part of at most 0.5 s between them are merged into one event (no labels); events matched one-to-one to 310 annotations, any overlap. Other gaps / IoU >= 0.3, 0.5 in run_level_sensitivity.csv
+
+rules only (all 2338 candidates): segments FN= 37 recall=0.881 precision=0.117  |  runs: events= 1617 runs found=306/310 FN=  4 recall=0.987 precision=0.189
+
+xgboost: held-out average precision 0.383
+  target 0.99: segments kept= 2023 FN= 37 recall=0.881 precision=0.135  |  runs: events= 1426 runs found=306/310 FN=  4 recall=0.987 precision=0.215
+  target 0.98: segments kept= 1893 FN= 38 recall=0.877 precision=0.144  |  runs: events= 1346 runs found=305/310 FN=  5 recall=0.984 precision=0.227
+  target 0.97: segments kept= 1801 FN= 39 recall=0.874 precision=0.150  |  runs: events= 1293 runs found=305/310 FN=  5 recall=0.984 precision=0.236
+  target 0.95: segments kept= 1607 FN= 46 recall=0.852 precision=0.164  |  runs: events= 1176 runs found=302/310 FN=  8 recall=0.974 precision=0.257
+  target 0.90: segments kept= 1218 FN= 61 recall=0.803 precision=0.204  |  runs: events=  941 runs found=289/310 FN= 21 recall=0.932 precision=0.307
+  target 0.80: segments kept=  942 FN= 85 recall=0.726 precision=0.239  |  runs: events=  761 runs found=267/310 FN= 43 recall=0.861 precision=0.351
+  target 0.70: segments kept=  710 FN=110 recall=0.645 precision=0.282  |  runs: events=  607 runs found=242/310 FN= 68 recall=0.781 precision=0.399
+  target 0.60: segments kept=  520 FN=135 recall=0.565 precision=0.337  |  runs: events=  468 runs found=212/310 FN= 98 recall=0.684 precision=0.453
+  target 0.50: segments kept=  399 FN=161 recall=0.481 precision=0.373  |  runs: events=  374 runs found=186/310 FN=124 recall=0.600 precision=0.497
+
+tabpfn: held-out average precision 0.487
+  target 0.99: segments kept= 1823 FN= 39 recall=0.874 precision=0.149  |  runs: events= 1272 runs found=303/310 FN=  7 recall=0.977 precision=0.238
+  target 0.98: segments kept= 1656 FN= 40 recall=0.871 precision=0.163  |  runs: events= 1170 runs found=302/310 FN=  8 recall=0.974 precision=0.258
+  target 0.97: segments kept= 1535 FN= 42 recall=0.865 precision=0.175  |  runs: events= 1098 runs found=301/310 FN=  9 recall=0.971 precision=0.274
+  target 0.95: segments kept= 1344 FN= 53 recall=0.829 precision=0.191  |  runs: events=  984 runs found=292/310 FN= 18 recall=0.942 precision=0.297
+  target 0.90: segments kept= 1108 FN= 60 recall=0.806 precision=0.226  |  runs: events=  858 runs found=286/310 FN= 24 recall=0.923 precision=0.333
+  target 0.80: segments kept=  756 FN= 87 recall=0.719 precision=0.295  |  runs: events=  644 runs found=261/310 FN= 49 recall=0.842 precision=0.405
+  target 0.70: segments kept=  535 FN=117 recall=0.623 precision=0.361  |  runs: events=  485 runs found=229/310 FN= 81 recall=0.739 precision=0.472
+  target 0.60: segments kept=  407 FN=142 recall=0.542 precision=0.413  |  runs: events=  390 runs found=204/310 FN=106 recall=0.658 precision=0.523
+  target 0.50: segments kept=  299 FN=165 recall=0.468 precision=0.485  |  runs: events=  292 runs found=173/310 FN=137 recall=0.558 precision=0.592
+
+tabicl: held-out average precision 0.476
+  target 0.99: segments kept= 1940 FN= 39 recall=0.874 precision=0.140  |  runs: events= 1353 runs found=303/310 FN=  7 recall=0.977 precision=0.224
+  target 0.98: segments kept= 1764 FN= 44 recall=0.858 precision=0.151  |  runs: events= 1235 runs found=298/310 FN= 12 recall=0.961 precision=0.241
+  target 0.97: segments kept= 1585 FN= 44 recall=0.858 precision=0.168  |  runs: events= 1123 runs found=298/310 FN= 12 recall=0.961 precision=0.265
+  target 0.95: segments kept= 1462 FN= 47 recall=0.848 precision=0.180  |  runs: events= 1050 runs found=297/310 FN= 13 recall=0.958 precision=0.283
+  target 0.90: segments kept= 1175 FN= 62 recall=0.800 precision=0.211  |  runs: events=  894 runs found=285/310 FN= 25 recall=0.919 precision=0.319
+  target 0.80: segments kept=  741 FN= 91 recall=0.706 precision=0.296  |  runs: events=  635 runs found=255/310 FN= 55 recall=0.823 precision=0.402
+  target 0.70: segments kept=  557 FN=115 recall=0.629 precision=0.350  |  runs: events=  503 runs found=231/310 FN= 79 recall=0.745 precision=0.459
+  target 0.60: segments kept=  417 FN=139 recall=0.552 precision=0.410  |  runs: events=  396 runs found=208/310 FN=102 recall=0.671 precision=0.525
+  target 0.50: segments kept=  303 FN=168 recall=0.458 precision=0.469  |  runs: events=  296 runs found=169/310 FN=141 recall=0.545 precision=0.571
+
+gnn: held-out average precision 0.400
+  target 0.99: segments kept= 1838 FN= 43 recall=0.861 precision=0.145  |  runs: events= 1268 runs found=299/310 FN= 11 recall=0.965 precision=0.236
+  target 0.98: segments kept= 1740 FN= 44 recall=0.858 precision=0.153  |  runs: events= 1204 runs found=297/310 FN= 13 recall=0.958 precision=0.247
+  target 0.97: segments kept= 1686 FN= 45 recall=0.855 precision=0.157  |  runs: events= 1165 runs found=297/310 FN= 13 recall=0.958 precision=0.255
+  target 0.95: segments kept= 1478 FN= 51 recall=0.835 precision=0.175  |  runs: events= 1026 runs found=295/310 FN= 15 recall=0.952 precision=0.288
+  target 0.90: segments kept= 1195 FN= 68 recall=0.781 precision=0.203  |  runs: events=  856 runs found=281/310 FN= 29 recall=0.906 precision=0.328
+  target 0.80: segments kept=  923 FN= 83 recall=0.732 precision=0.246  |  runs: events=  696 runs found=264/310 FN= 46 recall=0.852 precision=0.379
+  target 0.70: segments kept=  703 FN=100 recall=0.677 precision=0.299  |  runs: events=  574 runs found=240/310 FN= 70 recall=0.774 precision=0.418
+  target 0.60: segments kept=  483 FN=145 recall=0.532 precision=0.342  |  runs: events=  437 runs found=204/310 FN=106 recall=0.658 precision=0.467
+  target 0.50: segments kept=  342 FN=172 recall=0.445 precision=0.404  |  runs: events=  320 runs found=172/310 FN=138 recall=0.555 precision=0.537
+
+gnn_all: held-out average precision 0.467
+  target 0.99: segments kept= 2037 FN= 41 recall=0.868 precision=0.132  |  runs: events= 1369 runs found=301/310 FN=  9 recall=0.971 precision=0.220
+  target 0.98: segments kept= 1852 FN= 42 recall=0.865 precision=0.145  |  runs: events= 1244 runs found=298/310 FN= 12 recall=0.961 precision=0.240
+  target 0.97: segments kept= 1538 FN= 42 recall=0.865 precision=0.174  |  runs: events= 1046 runs found=297/310 FN= 13 recall=0.958 precision=0.284
+  target 0.95: segments kept= 1390 FN= 43 recall=0.861 precision=0.192  |  runs: events=  951 runs found=296/310 FN= 14 recall=0.955 precision=0.311
+  target 0.90: segments kept= 1098 FN= 58 recall=0.813 precision=0.230  |  runs: events=  770 runs found=282/310 FN= 28 recall=0.910 precision=0.366
+  target 0.80: segments kept=  766 FN= 89 recall=0.713 precision=0.289  |  runs: events=  574 runs found=256/310 FN= 54 recall=0.826 precision=0.446
+  target 0.70: segments kept=  564 FN=113 recall=0.635 precision=0.349  |  runs: events=  452 runs found=221/310 FN= 89 recall=0.713 precision=0.489
+  target 0.60: segments kept=  431 FN=138 recall=0.555 precision=0.399  |  runs: events=  373 runs found=199/310 FN=111 recall=0.642 precision=0.534
+  target 0.50: segments kept=  282 FN=168 recall=0.458 precision=0.504  |  runs: events=  261 runs found=162/310 FN=148 recall=0.523 precision=0.621
+
+gnn_all_tab: held-out average precision 0.402
+  target 0.99: segments kept= 1908 FN= 38 recall=0.877 precision=0.143  |  runs: events= 1307 runs found=304/310 FN=  6 recall=0.981 precision=0.233
+  target 0.98: segments kept= 1784 FN= 43 recall=0.861 precision=0.150  |  runs: events= 1226 runs found=301/310 FN=  9 recall=0.971 precision=0.246
+  target 0.97: segments kept= 1711 FN= 48 recall=0.845 precision=0.153  |  runs: events= 1186 runs found=297/310 FN= 13 recall=0.958 precision=0.250
+  target 0.95: segments kept= 1567 FN= 55 recall=0.823 precision=0.163  |  runs: events= 1101 runs found=291/310 FN= 19 recall=0.939 precision=0.264
+  target 0.90: segments kept= 1287 FN= 65 recall=0.790 precision=0.190  |  runs: events=  928 runs found=281/310 FN= 29 recall=0.906 precision=0.303
+  target 0.80: segments kept=  920 FN= 91 recall=0.706 precision=0.238  |  runs: events=  710 runs found=255/310 FN= 55 recall=0.823 precision=0.359
+  target 0.70: segments kept=  673 FN=116 recall=0.626 precision=0.288  |  runs: events=  554 runs found=218/310 FN= 92 recall=0.703 precision=0.394
+  target 0.60: segments kept=  489 FN=143 recall=0.539 precision=0.342  |  runs: events=  423 runs found=191/310 FN=119 recall=0.616 precision=0.452
+  target 0.50: segments kept=  355 FN=175 recall=0.435 precision=0.380  |  runs: events=  323 runs found=164/310 FN=146 recall=0.529 precision=0.508
+
+gnn_all_pre: held-out average precision 0.499
+  target 0.99: segments kept= 1841 FN= 42 recall=0.865 precision=0.146  |  runs: events= 1252 runs found=300/310 FN= 10 recall=0.968 precision=0.240
+  target 0.98: segments kept= 1717 FN= 42 recall=0.865 precision=0.156  |  runs: events= 1174 runs found=299/310 FN= 11 recall=0.965 precision=0.255
+  target 0.97: segments kept= 1559 FN= 48 recall=0.845 precision=0.168  |  runs: events= 1084 runs found=292/310 FN= 18 recall=0.942 precision=0.269
+  target 0.95: segments kept= 1409 FN= 52 recall=0.832 precision=0.183  |  runs: events=  976 runs found=288/310 FN= 22 recall=0.929 precision=0.295
+  target 0.90: segments kept= 1138 FN= 58 recall=0.813 precision=0.221  |  runs: events=  805 runs found=280/310 FN= 30 recall=0.903 precision=0.348
+  target 0.80: segments kept=  759 FN= 81 recall=0.739 precision=0.302  |  runs: events=  573 runs found=255/310 FN= 55 recall=0.823 precision=0.445
+  target 0.70: segments kept=  577 FN=102 recall=0.671 precision=0.360  |  runs: events=  470 runs found=235/310 FN= 75 recall=0.758 precision=0.500
+  target 0.60: segments kept=  402 FN=128 recall=0.587 precision=0.453  |  runs: events=  355 runs found=206/310 FN=104 recall=0.665 precision=0.580
+  target 0.50: segments kept=  289 FN=160 recall=0.484 precision=0.519  |  runs: events=  270 runs found=175/310 FN=135 recall=0.565 precision=0.648
+
+gnn_all_pre_tuned: held-out average precision 0.522
+  target 0.99: segments kept= 1835 FN= 44 recall=0.858 precision=0.145  |  runs: events= 1260 runs found=300/310 FN= 10 recall=0.968 precision=0.238
+  target 0.98: segments kept= 1736 FN= 45 recall=0.855 precision=0.153  |  runs: events= 1198 runs found=299/310 FN= 11 recall=0.965 precision=0.250
+  target 0.97: segments kept= 1658 FN= 46 recall=0.852 precision=0.159  |  runs: events= 1144 runs found=296/310 FN= 14 recall=0.955 precision=0.259
+  target 0.95: segments kept= 1473 FN= 52 recall=0.832 precision=0.175  |  runs: events= 1009 runs found=290/310 FN= 20 recall=0.935 precision=0.287
+  target 0.90: segments kept= 1188 FN= 60 recall=0.806 precision=0.210  |  runs: events=  845 runs found=282/310 FN= 28 recall=0.910 precision=0.334
+  target 0.80: segments kept=  810 FN= 76 recall=0.755 precision=0.289  |  runs: events=  620 runs found=260/310 FN= 50 recall=0.839 precision=0.419
+  target 0.70: segments kept=  569 FN=103 recall=0.668 precision=0.364  |  runs: events=  473 runs found=240/310 FN= 70 recall=0.774 precision=0.507
+  target 0.60: segments kept=  423 FN=132 recall=0.574 precision=0.421  |  runs: events=  370 runs found=205/310 FN=105 recall=0.661 precision=0.554
+  target 0.50: segments kept=  288 FN=160 recall=0.484 precision=0.521  |  runs: events=  264 runs found=170/310 FN=140 recall=0.548 precision=0.644
+
+ensemble xgboost + tabpfn: held-out average precision 0.470
+  target 0.99: segments kept= 1836 FN= 38 recall=0.877 precision=0.148  |  runs: events= 1296 runs found=305/310 FN=  5 recall=0.984 precision=0.235
+  target 0.98: segments kept= 1711 FN= 40 recall=0.871 precision=0.158  |  runs: events= 1225 runs found=303/310 FN=  7 recall=0.977 precision=0.247
+  target 0.97: segments kept= 1601 FN= 40 recall=0.871 precision=0.169  |  runs: events= 1148 runs found=303/310 FN=  7 recall=0.977 precision=0.264
+  target 0.95: segments kept= 1424 FN= 47 recall=0.848 precision=0.185  |  runs: events= 1048 runs found=299/310 FN= 11 recall=0.965 precision=0.285
+  target 0.90: segments kept= 1140 FN= 61 recall=0.803 precision=0.218  |  runs: events=  874 runs found=289/310 FN= 21 recall=0.932 precision=0.331
+  target 0.80: segments kept=  801 FN= 89 recall=0.713 precision=0.276  |  runs: events=  669 runs found=261/310 FN= 49 recall=0.842 precision=0.390
+  target 0.70: segments kept=  602 FN=108 recall=0.652 precision=0.336  |  runs: events=  546 runs found=240/310 FN= 70 recall=0.774 precision=0.440
+  target 0.60: segments kept=  467 FN=136 recall=0.561 precision=0.373  |  runs: events=  434 runs found=210/310 FN=100 recall=0.677 precision=0.484
+  target 0.50: segments kept=  335 FN=160 recall=0.484 precision=0.448  |  runs: events=  321 runs found=180/310 FN=130 recall=0.581 precision=0.561
+
+ensemble xgboost + tabicl: held-out average precision 0.467
+  target 0.99: segments kept= 1886 FN= 38 recall=0.877 precision=0.144  |  runs: events= 1326 runs found=305/310 FN=  5 recall=0.984 precision=0.230
+  target 0.98: segments kept= 1745 FN= 40 recall=0.871 precision=0.155  |  runs: events= 1244 runs found=302/310 FN=  8 recall=0.974 precision=0.243
+  target 0.97: segments kept= 1678 FN= 41 recall=0.868 precision=0.160  |  runs: events= 1196 runs found=302/310 FN=  8 recall=0.974 precision=0.253
+  target 0.95: segments kept= 1486 FN= 47 recall=0.848 precision=0.177  |  runs: events= 1087 runs found=299/310 FN= 11 recall=0.965 precision=0.275
+  target 0.90: segments kept= 1168 FN= 63 recall=0.797 precision=0.211  |  runs: events=  890 runs found=288/310 FN= 22 recall=0.929 precision=0.324
+  target 0.80: segments kept=  806 FN= 92 recall=0.703 precision=0.270  |  runs: events=  672 runs found=258/310 FN= 52 recall=0.832 precision=0.384
+  target 0.70: segments kept=  591 FN=116 recall=0.626 precision=0.328  |  runs: events=  531 runs found=231/310 FN= 79 recall=0.745 precision=0.435
+  target 0.60: segments kept=  466 FN=134 recall=0.568 precision=0.378  |  runs: events=  434 runs found=214/310 FN= 96 recall=0.690 precision=0.493
+  target 0.50: segments kept=  334 FN=165 recall=0.468 precision=0.434  |  runs: events=  322 runs found=176/310 FN=134 recall=0.568 precision=0.547
+
+ensemble xgboost + gnn: held-out average precision 0.460
+  target 0.99: segments kept= 1847 FN= 40 recall=0.871 precision=0.146  |  runs: events= 1277 runs found=304/310 FN=  6 recall=0.981 precision=0.238
+  target 0.98: segments kept= 1706 FN= 43 recall=0.861 precision=0.157  |  runs: events= 1190 runs found=301/310 FN=  9 recall=0.971 precision=0.253
+  target 0.97: segments kept= 1609 FN= 45 recall=0.855 precision=0.165  |  runs: events= 1135 runs found=300/310 FN= 10 recall=0.968 precision=0.264
+  target 0.95: segments kept= 1390 FN= 48 recall=0.845 precision=0.188  |  runs: events= 1003 runs found=298/310 FN= 12 recall=0.961 precision=0.297
+  target 0.90: segments kept= 1098 FN= 62 recall=0.800 precision=0.226  |  runs: events=  822 runs found=286/310 FN= 24 recall=0.923 precision=0.348
+  target 0.80: segments kept=  797 FN= 84 recall=0.729 precision=0.284  |  runs: events=  642 runs found=262/310 FN= 48 recall=0.845 precision=0.408
+  target 0.70: segments kept=  626 FN=108 recall=0.652 precision=0.323  |  runs: events=  540 runs found=243/310 FN= 67 recall=0.784 precision=0.450
+  target 0.60: segments kept=  455 FN=134 recall=0.568 precision=0.387  |  runs: events=  414 runs found=212/310 FN= 98 recall=0.684 precision=0.512
+  target 0.50: segments kept=  346 FN=158 recall=0.490 precision=0.439  |  runs: events=  324 runs found=180/310 FN=130 recall=0.581 precision=0.556
+
+ensemble xgboost + gnn_all: held-out average precision 0.494
+  target 0.99: segments kept= 1880 FN= 39 recall=0.874 precision=0.144  |  runs: events= 1287 runs found=304/310 FN=  6 recall=0.981 precision=0.236
+  target 0.98: segments kept= 1653 FN= 42 recall=0.865 precision=0.162  |  runs: events= 1146 runs found=299/310 FN= 11 recall=0.965 precision=0.261
+  target 0.97: segments kept= 1578 FN= 42 recall=0.865 precision=0.170  |  runs: events= 1108 runs found=299/310 FN= 11 recall=0.965 precision=0.270
+  target 0.95: segments kept= 1321 FN= 46 recall=0.852 precision=0.200  |  runs: events=  946 runs found=297/310 FN= 13 recall=0.958 precision=0.314
+  target 0.90: segments kept= 1050 FN= 57 recall=0.816 precision=0.241  |  runs: events=  777 runs found=288/310 FN= 22 recall=0.929 precision=0.371
+  target 0.80: segments kept=  755 FN= 87 recall=0.719 precision=0.295  |  runs: events=  605 runs found=263/310 FN= 47 recall=0.848 precision=0.435
+  target 0.70: segments kept=  565 FN=116 recall=0.626 precision=0.343  |  runs: events=  484 runs found=230/310 FN= 80 recall=0.742 precision=0.475
+  target 0.60: segments kept=  432 FN=135 recall=0.565 precision=0.405  |  runs: events=  387 runs found=205/310 FN=105 recall=0.661 precision=0.530
+  target 0.50: segments kept=  306 FN=157 recall=0.494 precision=0.500  |  runs: events=  285 runs found=178/310 FN=132 recall=0.574 precision=0.625
+
+ensemble xgboost + gnn_all_tab: held-out average precision 0.436
+  target 0.99: segments kept= 1814 FN= 40 recall=0.871 precision=0.149  |  runs: events= 1270 runs found=305/310 FN=  5 recall=0.984 precision=0.240
+  target 0.98: segments kept= 1715 FN= 41 recall=0.868 precision=0.157  |  runs: events= 1206 runs found=303/310 FN=  7 recall=0.977 precision=0.251
+  target 0.97: segments kept= 1585 FN= 44 recall=0.858 precision=0.168  |  runs: events= 1122 runs found=301/310 FN=  9 recall=0.971 precision=0.268
+  target 0.95: segments kept= 1430 FN= 51 recall=0.835 precision=0.181  |  runs: events= 1020 runs found=297/310 FN= 13 recall=0.958 precision=0.291
+  target 0.90: segments kept= 1174 FN= 68 recall=0.781 precision=0.206  |  runs: events=  883 runs found=282/310 FN= 28 recall=0.910 precision=0.319
+  target 0.80: segments kept=  903 FN= 86 recall=0.723 precision=0.248  |  runs: events=  706 runs found=259/310 FN= 51 recall=0.835 precision=0.367
+  target 0.70: segments kept=  651 FN=112 recall=0.639 precision=0.304  |  runs: events=  543 runs found=232/310 FN= 78 recall=0.748 precision=0.427
+  target 0.60: segments kept=  491 FN=139 recall=0.552 precision=0.348  |  runs: events=  432 runs found=201/310 FN=109 recall=0.648 precision=0.465
+  target 0.50: segments kept=  349 FN=171 recall=0.448 precision=0.398  |  runs: events=  327 runs found=166/310 FN=144 recall=0.535 precision=0.508
+
+ensemble xgboost + gnn_all_pre: held-out average precision 0.511
+  target 0.99: segments kept= 1794 FN= 38 recall=0.877 precision=0.152  |  runs: events= 1239 runs found=303/310 FN=  7 recall=0.977 precision=0.245
+  target 0.98: segments kept= 1661 FN= 40 recall=0.871 precision=0.163  |  runs: events= 1152 runs found=301/310 FN=  9 recall=0.971 precision=0.261
+  target 0.97: segments kept= 1578 FN= 41 recall=0.868 precision=0.170  |  runs: events= 1104 runs found=300/310 FN= 10 recall=0.968 precision=0.272
+  target 0.95: segments kept= 1375 FN= 45 recall=0.855 precision=0.193  |  runs: events=  982 runs found=296/310 FN= 14 recall=0.955 precision=0.301
+  target 0.90: segments kept= 1063 FN= 59 recall=0.810 precision=0.236  |  runs: events=  787 runs found=286/310 FN= 24 recall=0.923 precision=0.363
+  target 0.80: segments kept=  766 FN= 85 recall=0.726 precision=0.294  |  runs: events=  602 runs found=257/310 FN= 53 recall=0.829 precision=0.427
+  target 0.70: segments kept=  580 FN=111 recall=0.642 precision=0.343  |  runs: events=  495 runs found=234/310 FN= 76 recall=0.755 precision=0.473
+  target 0.60: segments kept=  396 FN=138 recall=0.555 precision=0.434  |  runs: events=  362 runs found=201/310 FN=109 recall=0.648 precision=0.555
+  target 0.50: segments kept=  314 FN=156 recall=0.497 precision=0.490  |  runs: events=  291 runs found=181/310 FN=129 recall=0.584 precision=0.622
+
+ensemble xgboost + gnn_all_pre_tuned: held-out average precision 0.525
+  target 0.99: segments kept= 1862 FN= 38 recall=0.877 precision=0.146  |  runs: events= 1287 runs found=303/310 FN=  7 recall=0.977 precision=0.235
+  target 0.98: segments kept= 1708 FN= 38 recall=0.877 precision=0.159  |  runs: events= 1186 runs found=303/310 FN=  7 recall=0.977 precision=0.255
+  target 0.97: segments kept= 1591 FN= 39 recall=0.874 precision=0.170  |  runs: events= 1110 runs found=302/310 FN=  8 recall=0.974 precision=0.272
+  target 0.95: segments kept= 1376 FN= 46 recall=0.852 precision=0.192  |  runs: events=  985 runs found=296/310 FN= 14 recall=0.955 precision=0.301
+  target 0.90: segments kept= 1119 FN= 55 recall=0.823 precision=0.228  |  runs: events=  828 runs found=291/310 FN= 19 recall=0.939 precision=0.351
+  target 0.80: segments kept=  804 FN= 84 recall=0.729 precision=0.281  |  runs: events=  634 runs found=259/310 FN= 51 recall=0.835 precision=0.409
+  target 0.70: segments kept=  553 FN=117 recall=0.623 precision=0.349  |  runs: events=  470 runs found=228/310 FN= 82 recall=0.735 precision=0.485
+  target 0.60: segments kept=  421 FN=133 recall=0.571 precision=0.420  |  runs: events=  376 runs found=209/310 FN=101 recall=0.674 precision=0.556
+  target 0.50: segments kept=  309 FN=155 recall=0.500 precision=0.502  |  runs: events=  289 runs found=182/310 FN=128 recall=0.587 precision=0.630
+
+ensemble tabpfn + tabicl: held-out average precision 0.496
+  target 0.99: segments kept= 1857 FN= 40 recall=0.871 precision=0.145  |  runs: events= 1299 runs found=302/310 FN=  8 recall=0.974 precision=0.232
+  target 0.98: segments kept= 1671 FN= 40 recall=0.871 precision=0.162  |  runs: events= 1175 runs found=302/310 FN=  8 recall=0.974 precision=0.257
+  target 0.97: segments kept= 1572 FN= 41 recall=0.868 precision=0.171  |  runs: events= 1116 runs found=301/310 FN=  9 recall=0.971 precision=0.270
+  target 0.95: segments kept= 1416 FN= 48 recall=0.845 precision=0.185  |  runs: events= 1026 runs found=298/310 FN= 12 recall=0.961 precision=0.290
+  target 0.90: segments kept= 1110 FN= 62 recall=0.800 precision=0.223  |  runs: events=  851 runs found=285/310 FN= 25 recall=0.919 precision=0.335
+  target 0.80: segments kept=  759 FN= 86 recall=0.723 precision=0.295  |  runs: events=  652 runs found=261/310 FN= 49 recall=0.842 precision=0.400
+  target 0.70: segments kept=  552 FN=115 recall=0.629 precision=0.353  |  runs: events=  502 runs found=233/310 FN= 77 recall=0.752 precision=0.464
+  target 0.60: segments kept=  410 FN=142 recall=0.542 precision=0.410  |  runs: events=  392 runs found=204/310 FN=106 recall=0.658 precision=0.520
+  target 0.50: segments kept=  292 FN=169 recall=0.455 precision=0.483  |  runs: events=  287 runs found=167/310 FN=143 recall=0.539 precision=0.582
+
+ensemble tabpfn + gnn: held-out average precision 0.502
+  target 0.99: segments kept= 1830 FN= 41 recall=0.868 precision=0.147  |  runs: events= 1250 runs found=302/310 FN=  8 recall=0.974 precision=0.242
+  target 0.98: segments kept= 1615 FN= 44 recall=0.858 precision=0.165  |  runs: events= 1129 runs found=299/310 FN= 11 recall=0.965 precision=0.265
+  target 0.97: segments kept= 1508 FN= 46 recall=0.852 precision=0.175  |  runs: events= 1065 runs found=296/310 FN= 14 recall=0.955 precision=0.278
+  target 0.95: segments kept= 1332 FN= 47 recall=0.848 precision=0.197  |  runs: events=  952 runs found=292/310 FN= 18 recall=0.942 precision=0.307
+  target 0.90: segments kept= 1035 FN= 63 recall=0.797 precision=0.239  |  runs: events=  781 runs found=284/310 FN= 26 recall=0.916 precision=0.364
+  target 0.80: segments kept=  746 FN= 84 recall=0.729 precision=0.303  |  runs: events=  615 runs found=262/310 FN= 48 recall=0.845 precision=0.426
+  target 0.70: segments kept=  543 FN=110 recall=0.645 precision=0.368  |  runs: events=  489 runs found=236/310 FN= 74 recall=0.761 precision=0.483
+  target 0.60: segments kept=  404 FN=141 recall=0.545 precision=0.418  |  runs: events=  377 runs found=201/310 FN=109 recall=0.648 precision=0.533
+  target 0.50: segments kept=  294 FN=173 recall=0.442 precision=0.466  |  runs: events=  282 runs found=167/310 FN=143 recall=0.539 precision=0.592
+
+ensemble tabpfn + gnn_all: held-out average precision 0.524
+  target 0.99: segments kept= 1930 FN= 42 recall=0.865 precision=0.139  |  runs: events= 1312 runs found=300/310 FN= 10 recall=0.968 precision=0.229
+  target 0.98: segments kept= 1685 FN= 43 recall=0.861 precision=0.158  |  runs: events= 1161 runs found=299/310 FN= 11 recall=0.965 precision=0.258
+  target 0.97: segments kept= 1447 FN= 43 recall=0.861 precision=0.185  |  runs: events= 1010 runs found=298/310 FN= 12 recall=0.961 precision=0.295
+  target 0.95: segments kept= 1196 FN= 48 recall=0.845 precision=0.219  |  runs: events=  854 runs found=293/310 FN= 17 recall=0.945 precision=0.343
+  target 0.90: segments kept=  970 FN= 60 recall=0.806 precision=0.258  |  runs: events=  725 runs found=284/310 FN= 26 recall=0.916 precision=0.392
+  target 0.80: segments kept=  710 FN= 80 recall=0.742 precision=0.324  |  runs: events=  582 runs found=262/310 FN= 48 recall=0.845 precision=0.450
+  target 0.70: segments kept=  528 FN=112 recall=0.639 precision=0.375  |  runs: events=  464 runs found=231/310 FN= 79 recall=0.745 precision=0.498
+  target 0.60: segments kept=  377 FN=138 recall=0.555 precision=0.456  |  runs: events=  347 runs found=202/310 FN=108 recall=0.652 precision=0.582
+  target 0.50: segments kept=  277 FN=165 recall=0.468 precision=0.523  |  runs: events=  263 runs found=170/310 FN=140 recall=0.548 precision=0.646
+
+ensemble tabpfn + gnn_all_tab: held-out average precision 0.482
+  target 0.99: segments kept= 1791 FN= 40 recall=0.871 precision=0.151  |  runs: events= 1234 runs found=303/310 FN=  7 recall=0.977 precision=0.246
+  target 0.98: segments kept= 1637 FN= 46 recall=0.852 precision=0.161  |  runs: events= 1135 runs found=298/310 FN= 12 recall=0.961 precision=0.263
+  target 0.97: segments kept= 1493 FN= 48 recall=0.845 precision=0.175  |  runs: events= 1061 runs found=297/310 FN= 13 recall=0.958 precision=0.280
+  target 0.95: segments kept= 1362 FN= 51 recall=0.835 precision=0.190  |  runs: events=  971 runs found=295/310 FN= 15 recall=0.952 precision=0.304
+  target 0.90: segments kept= 1085 FN= 65 recall=0.790 precision=0.226  |  runs: events=  823 runs found=280/310 FN= 30 recall=0.903 precision=0.340
+  target 0.80: segments kept=  803 FN= 89 recall=0.713 precision=0.275  |  runs: events=  653 runs found=258/310 FN= 52 recall=0.832 precision=0.395
+  target 0.70: segments kept=  592 FN=114 recall=0.632 precision=0.331  |  runs: events=  515 runs found=226/310 FN= 84 recall=0.729 precision=0.439
+  target 0.60: segments kept=  443 FN=139 recall=0.552 precision=0.386  |  runs: events=  405 runs found=199/310 FN=111 recall=0.642 precision=0.491
+  target 0.50: segments kept=  303 FN=171 recall=0.448 precision=0.459  |  runs: events=  290 runs found=166/310 FN=144 recall=0.535 precision=0.572
+
+ensemble tabpfn + gnn_all_pre: held-out average precision 0.548
+  target 0.99: segments kept= 1840 FN= 41 recall=0.868 precision=0.146  |  runs: events= 1267 runs found=301/310 FN=  9 recall=0.971 precision=0.238
+  target 0.98: segments kept= 1562 FN= 44 recall=0.858 precision=0.170  |  runs: events= 1084 runs found=298/310 FN= 12 recall=0.961 precision=0.275
+  target 0.97: segments kept= 1484 FN= 46 recall=0.852 precision=0.178  |  runs: events= 1037 runs found=296/310 FN= 14 recall=0.955 precision=0.285
+  target 0.95: segments kept= 1308 FN= 48 recall=0.845 precision=0.200  |  runs: events=  931 runs found=294/310 FN= 16 recall=0.948 precision=0.316
+  target 0.90: segments kept=  995 FN= 58 recall=0.813 precision=0.253  |  runs: events=  743 runs found=281/310 FN= 29 recall=0.906 precision=0.378
+  target 0.80: segments kept=  699 FN= 82 recall=0.735 precision=0.326  |  runs: events=  573 runs found=261/310 FN= 49 recall=0.842 precision=0.455
+  target 0.70: segments kept=  515 FN=110 recall=0.645 precision=0.388  |  runs: events=  450 runs found=230/310 FN= 80 recall=0.742 precision=0.511
+  target 0.60: segments kept=  366 FN=135 recall=0.565 precision=0.478  |  runs: events=  341 runs found=203/310 FN=107 recall=0.655 precision=0.595
+  target 0.50: segments kept=  283 FN=157 recall=0.494 precision=0.541  |  runs: events=  269 runs found=178/310 FN=132 recall=0.574 precision=0.662
+
+ensemble tabpfn + gnn_all_pre_tuned: held-out average precision 0.559
+  target 0.99: segments kept= 1808 FN= 44 recall=0.858 precision=0.147  |  runs: events= 1246 runs found=298/310 FN= 12 recall=0.961 precision=0.239
+  target 0.98: segments kept= 1622 FN= 44 recall=0.858 precision=0.164  |  runs: events= 1118 runs found=298/310 FN= 12 recall=0.961 precision=0.267
+  target 0.97: segments kept= 1545 FN= 44 recall=0.858 precision=0.172  |  runs: events= 1063 runs found=298/310 FN= 12 recall=0.961 precision=0.280
+  target 0.95: segments kept= 1289 FN= 46 recall=0.852 precision=0.205  |  runs: events=  915 runs found=295/310 FN= 15 recall=0.952 precision=0.322
+  target 0.90: segments kept= 1038 FN= 53 recall=0.829 precision=0.248  |  runs: events=  777 runs found=287/310 FN= 23 recall=0.926 precision=0.369
+  target 0.80: segments kept=  735 FN= 84 recall=0.729 precision=0.307  |  runs: events=  599 runs found=257/310 FN= 53 recall=0.829 precision=0.429
+  target 0.70: segments kept=  504 FN=110 recall=0.645 precision=0.397  |  runs: events=  443 runs found=229/310 FN= 81 recall=0.739 precision=0.517
+  target 0.60: segments kept=  372 FN=136 recall=0.561 precision=0.468  |  runs: events=  341 runs found=206/310 FN=104 recall=0.665 precision=0.604
+  target 0.50: segments kept=  278 FN=159 recall=0.487 precision=0.543  |  runs: events=  265 runs found=179/310 FN=131 recall=0.577 precision=0.675
+
+ensemble tabicl + gnn: held-out average precision 0.488
+  target 0.99: segments kept= 1893 FN= 41 recall=0.868 precision=0.142  |  runs: events= 1300 runs found=301/310 FN=  9 recall=0.971 precision=0.232
+  target 0.98: segments kept= 1676 FN= 45 recall=0.855 precision=0.158  |  runs: events= 1156 runs found=298/310 FN= 12 recall=0.961 precision=0.258
+  target 0.97: segments kept= 1544 FN= 48 recall=0.845 precision=0.170  |  runs: events= 1080 runs found=293/310 FN= 17 recall=0.945 precision=0.271
+  target 0.95: segments kept= 1361 FN= 51 recall=0.835 precision=0.190  |  runs: events=  970 runs found=290/310 FN= 20 recall=0.935 precision=0.299
+  target 0.90: segments kept= 1066 FN= 62 recall=0.800 precision=0.233  |  runs: events=  788 runs found=285/310 FN= 25 recall=0.919 precision=0.362
+  target 0.80: segments kept=  738 FN= 85 recall=0.726 precision=0.305  |  runs: events=  615 runs found=262/310 FN= 48 recall=0.845 precision=0.426
+  target 0.70: segments kept=  553 FN=112 recall=0.639 precision=0.358  |  runs: events=  491 runs found=234/310 FN= 76 recall=0.755 precision=0.477
+  target 0.60: segments kept=  400 FN=141 recall=0.545 precision=0.422  |  runs: events=  374 runs found=201/310 FN=109 recall=0.648 precision=0.537
+  target 0.50: segments kept=  320 FN=163 recall=0.474 precision=0.459  |  runs: events=  306 runs found=177/310 FN=133 recall=0.571 precision=0.578
+
+ensemble tabicl + gnn_all: held-out average precision 0.513
+  target 0.99: segments kept= 2006 FN= 42 recall=0.865 precision=0.134  |  runs: events= 1370 runs found=300/310 FN= 10 recall=0.968 precision=0.219
+  target 0.98: segments kept= 1755 FN= 43 recall=0.861 precision=0.152  |  runs: events= 1194 runs found=299/310 FN= 11 recall=0.965 precision=0.250
+  target 0.97: segments kept= 1468 FN= 44 recall=0.858 precision=0.181  |  runs: events= 1026 runs found=296/310 FN= 14 recall=0.955 precision=0.288
+  target 0.95: segments kept= 1250 FN= 49 recall=0.842 precision=0.209  |  runs: events=  883 runs found=290/310 FN= 20 recall=0.935 precision=0.328
+  target 0.90: segments kept=  978 FN= 57 recall=0.816 precision=0.259  |  runs: events=  728 runs found=286/310 FN= 24 recall=0.923 precision=0.393
+  target 0.80: segments kept=  725 FN= 83 recall=0.732 precision=0.313  |  runs: events=  591 runs found=259/310 FN= 51 recall=0.835 precision=0.438
+  target 0.70: segments kept=  502 FN=120 recall=0.613 precision=0.378  |  runs: events=  443 runs found=224/310 FN= 86 recall=0.723 precision=0.506
+  target 0.60: segments kept=  377 FN=137 recall=0.558 precision=0.459  |  runs: events=  347 runs found=201/310 FN=109 recall=0.648 precision=0.579
+  target 0.50: segments kept=  285 FN=161 recall=0.481 precision=0.523  |  runs: events=  271 runs found=176/310 FN=134 recall=0.568 precision=0.649
+
+ensemble tabicl + gnn_all_tab: held-out average precision 0.484
+  target 0.99: segments kept= 1824 FN= 40 recall=0.871 precision=0.148  |  runs: events= 1256 runs found=304/310 FN=  6 recall=0.981 precision=0.242
+  target 0.98: segments kept= 1708 FN= 43 recall=0.861 precision=0.156  |  runs: events= 1177 runs found=301/310 FN=  9 recall=0.971 precision=0.256
+  target 0.97: segments kept= 1525 FN= 46 recall=0.852 precision=0.173  |  runs: events= 1064 runs found=298/310 FN= 12 recall=0.961 precision=0.280
+  target 0.95: segments kept= 1390 FN= 49 recall=0.842 precision=0.188  |  runs: events=  995 runs found=295/310 FN= 15 recall=0.952 precision=0.296
+  target 0.90: segments kept= 1118 FN= 63 recall=0.797 precision=0.221  |  runs: events=  835 runs found=281/310 FN= 29 recall=0.906 precision=0.337
+  target 0.80: segments kept=  773 FN= 94 recall=0.697 precision=0.279  |  runs: events=  639 runs found=255/310 FN= 55 recall=0.823 precision=0.399
+  target 0.70: segments kept=  600 FN=112 recall=0.639 precision=0.330  |  runs: events=  524 runs found=230/310 FN= 80 recall=0.742 precision=0.439
+  target 0.60: segments kept=  437 FN=142 recall=0.542 precision=0.384  |  runs: events=  398 runs found=198/310 FN=112 recall=0.639 precision=0.497
+  target 0.50: segments kept=  293 FN=173 recall=0.442 precision=0.468  |  runs: events=  278 runs found=161/310 FN=149 recall=0.519 precision=0.579
+
+ensemble tabicl + gnn_all_pre: held-out average precision 0.537
+  target 0.99: segments kept= 1884 FN= 41 recall=0.868 precision=0.143  |  runs: events= 1297 runs found=301/310 FN=  9 recall=0.971 precision=0.232
+  target 0.98: segments kept= 1670 FN= 43 recall=0.861 precision=0.160  |  runs: events= 1147 runs found=299/310 FN= 11 recall=0.965 precision=0.261
+  target 0.97: segments kept= 1454 FN= 47 recall=0.848 precision=0.181  |  runs: events= 1020 runs found=296/310 FN= 14 recall=0.955 precision=0.290
+  target 0.95: segments kept= 1306 FN= 49 recall=0.842 precision=0.200  |  runs: events=  924 runs found=293/310 FN= 17 recall=0.945 precision=0.317
+  target 0.90: segments kept= 1060 FN= 56 recall=0.819 precision=0.240  |  runs: events=  774 runs found=283/310 FN= 27 recall=0.913 precision=0.366
+  target 0.80: segments kept=  686 FN= 90 recall=0.710 precision=0.321  |  runs: events=  561 runs found=254/310 FN= 56 recall=0.819 precision=0.453
+  target 0.70: segments kept=  504 FN=112 recall=0.639 precision=0.393  |  runs: events=  449 runs found=229/310 FN= 81 recall=0.739 precision=0.510
+  target 0.60: segments kept=  367 FN=136 recall=0.561 precision=0.474  |  runs: events=  340 runs found=201/310 FN=109 recall=0.648 precision=0.591
+  target 0.50: segments kept=  290 FN=159 recall=0.487 precision=0.521  |  runs: events=  276 runs found=177/310 FN=133 recall=0.571 precision=0.641
+
+ensemble tabicl + gnn_all_pre_tuned: held-out average precision 0.553
+  target 0.99: segments kept= 1843 FN= 44 recall=0.858 precision=0.144  |  runs: events= 1264 runs found=299/310 FN= 11 recall=0.965 precision=0.237
+  target 0.98: segments kept= 1707 FN= 44 recall=0.858 precision=0.156  |  runs: events= 1172 runs found=298/310 FN= 12 recall=0.961 precision=0.254
+  target 0.97: segments kept= 1526 FN= 45 recall=0.855 precision=0.174  |  runs: events= 1060 runs found=297/310 FN= 13 recall=0.958 precision=0.280
+  target 0.95: segments kept= 1347 FN= 45 recall=0.855 precision=0.197  |  runs: events=  948 runs found=297/310 FN= 13 recall=0.958 precision=0.313
+  target 0.90: segments kept= 1027 FN= 58 recall=0.813 precision=0.245  |  runs: events=  764 runs found=283/310 FN= 27 recall=0.913 precision=0.370
+  target 0.80: segments kept=  731 FN= 86 recall=0.723 precision=0.306  |  runs: events=  594 runs found=257/310 FN= 53 recall=0.829 precision=0.433
+  target 0.70: segments kept=  498 FN=110 recall=0.645 precision=0.402  |  runs: events=  440 runs found=229/310 FN= 81 recall=0.739 precision=0.520
+  target 0.60: segments kept=  376 FN=132 recall=0.574 precision=0.473  |  runs: events=  347 runs found=208/310 FN=102 recall=0.671 precision=0.599
+  target 0.50: segments kept=  276 FN=163 recall=0.474 precision=0.533  |  runs: events=  265 runs found=177/310 FN=133 recall=0.571 precision=0.668
+
+ensemble gnn + gnn_all: held-out average precision 0.463
+  target 0.99: segments kept= 1915 FN= 43 recall=0.861 precision=0.139  |  runs: events= 1293 runs found=297/310 FN= 13 recall=0.958 precision=0.230
+  target 0.98: segments kept= 1681 FN= 43 recall=0.861 precision=0.159  |  runs: events= 1138 runs found=297/310 FN= 13 recall=0.958 precision=0.261
+  target 0.97: segments kept= 1571 FN= 44 recall=0.858 precision=0.169  |  runs: events= 1067 runs found=297/310 FN= 13 recall=0.958 precision=0.278
+  target 0.95: segments kept= 1378 FN= 47 recall=0.848 precision=0.191  |  runs: events=  957 runs found=294/310 FN= 16 recall=0.948 precision=0.307
+  target 0.90: segments kept= 1074 FN= 63 recall=0.797 precision=0.230  |  runs: events=  772 runs found=282/310 FN= 28 recall=0.910 precision=0.365
+  target 0.80: segments kept=  836 FN= 84 recall=0.729 precision=0.270  |  runs: events=  633 runs found=262/310 FN= 48 recall=0.845 precision=0.414
+  target 0.70: segments kept=  606 FN=115 recall=0.629 precision=0.322  |  runs: events=  500 runs found=227/310 FN= 83 recall=0.732 precision=0.454
+  target 0.60: segments kept=  436 FN=141 recall=0.545 precision=0.388  |  runs: events=  386 runs found=198/310 FN=112 recall=0.639 precision=0.513
+  target 0.50: segments kept=  312 FN=166 recall=0.465 precision=0.462  |  runs: events=  291 runs found=173/310 FN=137 recall=0.558 precision=0.595
+
+ensemble gnn + gnn_all_tab: held-out average precision 0.461
+  target 0.99: segments kept= 1759 FN= 45 recall=0.855 precision=0.151  |  runs: events= 1198 runs found=299/310 FN= 11 recall=0.965 precision=0.250
+  target 0.98: segments kept= 1666 FN= 46 recall=0.852 precision=0.158  |  runs: events= 1135 runs found=297/310 FN= 13 recall=0.958 precision=0.262
+  target 0.97: segments kept= 1517 FN= 48 recall=0.845 precision=0.173  |  runs: events= 1047 runs found=294/310 FN= 16 recall=0.948 precision=0.281
+  target 0.95: segments kept= 1286 FN= 51 recall=0.835 precision=0.201  |  runs: events=  913 runs found=291/310 FN= 19 recall=0.939 precision=0.319
+  target 0.90: segments kept= 1047 FN= 63 recall=0.797 precision=0.236  |  runs: events=  775 runs found=284/310 FN= 26 recall=0.916 precision=0.366
+  target 0.80: segments kept=  803 FN= 83 recall=0.732 precision=0.283  |  runs: events=  622 runs found=265/310 FN= 45 recall=0.855 precision=0.426
+  target 0.70: segments kept=  608 FN=111 recall=0.642 precision=0.327  |  runs: events=  501 runs found=235/310 FN= 75 recall=0.758 precision=0.469
+  target 0.60: segments kept=  461 FN=140 recall=0.548 precision=0.369  |  runs: events=  408 runs found=203/310 FN=107 recall=0.655 precision=0.498
+  target 0.50: segments kept=  329 FN=171 recall=0.448 precision=0.422  |  runs: events=  300 runs found=170/310 FN=140 recall=0.548 precision=0.567
+
+ensemble gnn + gnn_all_pre: held-out average precision 0.486
+  target 0.99: segments kept= 1791 FN= 42 recall=0.865 precision=0.150  |  runs: events= 1220 runs found=301/310 FN=  9 recall=0.971 precision=0.247
+  target 0.98: segments kept= 1646 FN= 45 recall=0.855 precision=0.161  |  runs: events= 1114 runs found=297/310 FN= 13 recall=0.958 precision=0.267
+  target 0.97: segments kept= 1541 FN= 46 recall=0.852 precision=0.171  |  runs: events= 1054 runs found=296/310 FN= 14 recall=0.955 precision=0.281
+  target 0.95: segments kept= 1343 FN= 48 recall=0.845 precision=0.195  |  runs: events=  935 runs found=291/310 FN= 19 recall=0.939 precision=0.311
+  target 0.90: segments kept= 1122 FN= 55 recall=0.823 precision=0.227  |  runs: events=  801 runs found=283/310 FN= 27 recall=0.913 precision=0.353
+  target 0.80: segments kept=  792 FN= 83 recall=0.732 precision=0.287  |  runs: events=  604 runs found=260/310 FN= 50 recall=0.839 precision=0.430
+  target 0.70: segments kept=  581 FN=106 recall=0.658 precision=0.351  |  runs: events=  472 runs found=231/310 FN= 79 recall=0.745 precision=0.489
+  target 0.60: segments kept=  421 FN=139 recall=0.552 precision=0.406  |  runs: events=  375 runs found=201/310 FN=109 recall=0.648 precision=0.536
+  target 0.50: segments kept=  288 FN=169 recall=0.455 precision=0.490  |  runs: events=  272 runs found=170/310 FN=140 recall=0.548 precision=0.625
+
+ensemble gnn + gnn_all_pre_tuned: held-out average precision 0.502
+  target 0.99: segments kept= 1809 FN= 43 recall=0.861 precision=0.148  |  runs: events= 1226 runs found=298/310 FN= 12 recall=0.961 precision=0.243
+  target 0.98: segments kept= 1675 FN= 43 recall=0.861 precision=0.159  |  runs: events= 1131 runs found=298/310 FN= 12 recall=0.961 precision=0.263
+  target 0.97: segments kept= 1533 FN= 46 recall=0.852 precision=0.172  |  runs: events= 1046 runs found=296/310 FN= 14 recall=0.955 precision=0.283
+  target 0.95: segments kept= 1344 FN= 48 recall=0.845 precision=0.195  |  runs: events=  935 runs found=292/310 FN= 18 recall=0.942 precision=0.312
+  target 0.90: segments kept= 1116 FN= 58 recall=0.813 precision=0.226  |  runs: events=  795 runs found=279/310 FN= 31 recall=0.900 precision=0.351
+  target 0.80: segments kept=  789 FN= 81 recall=0.739 precision=0.290  |  runs: events=  610 runs found=262/310 FN= 48 recall=0.845 precision=0.430
+  target 0.70: segments kept=  596 FN=104 recall=0.665 precision=0.346  |  runs: events=  488 runs found=237/310 FN= 73 recall=0.765 precision=0.486
+  target 0.60: segments kept=  408 FN=135 recall=0.565 precision=0.429  |  runs: events=  369 runs found=205/310 FN=105 recall=0.661 precision=0.556
+  target 0.50: segments kept=  307 FN=160 recall=0.484 precision=0.489  |  runs: events=  288 runs found=177/310 FN=133 recall=0.571 precision=0.615
+
+ensemble gnn_all + gnn_all_tab: held-out average precision 0.493
+  target 0.99: segments kept= 1932 FN= 41 recall=0.868 precision=0.139  |  runs: events= 1297 runs found=301/310 FN=  9 recall=0.971 precision=0.232
+  target 0.98: segments kept= 1714 FN= 42 recall=0.865 precision=0.156  |  runs: events= 1159 runs found=299/310 FN= 11 recall=0.965 precision=0.258
+  target 0.97: segments kept= 1444 FN= 46 recall=0.852 precision=0.183  |  runs: events=  995 runs found=295/310 FN= 15 recall=0.952 precision=0.296
+  target 0.95: segments kept= 1208 FN= 53 recall=0.829 precision=0.213  |  runs: events=  856 runs found=289/310 FN= 21 recall=0.932 precision=0.338
+  target 0.90: segments kept=  985 FN= 67 recall=0.784 precision=0.247  |  runs: events=  720 runs found=274/310 FN= 36 recall=0.884 precision=0.381
+  target 0.80: segments kept=  756 FN= 85 recall=0.726 precision=0.298  |  runs: events=  581 runs found=258/310 FN= 52 recall=0.832 precision=0.444
+  target 0.70: segments kept=  546 FN=115 recall=0.629 precision=0.357  |  runs: events=  450 runs found=223/310 FN= 87 recall=0.719 precision=0.496
+  target 0.60: segments kept=  411 FN=144 recall=0.535 precision=0.404  |  runs: events=  358 runs found=193/310 FN=117 recall=0.623 precision=0.539
+  target 0.50: segments kept=  314 FN=163 recall=0.474 precision=0.468  |  runs: events=  279 runs found=169/310 FN=141 recall=0.545 precision=0.606
+
+ensemble gnn_all + gnn_all_pre: held-out average precision 0.518
+  target 0.99: segments kept= 1884 FN= 42 recall=0.865 precision=0.142  |  runs: events= 1276 runs found=299/310 FN= 11 recall=0.965 precision=0.234
+  target 0.98: segments kept= 1757 FN= 43 recall=0.861 precision=0.152  |  runs: events= 1193 runs found=298/310 FN= 12 recall=0.961 precision=0.250
+  target 0.97: segments kept= 1463 FN= 46 recall=0.852 precision=0.180  |  runs: events= 1001 runs found=294/310 FN= 16 recall=0.948 precision=0.294
+  target 0.95: segments kept= 1311 FN= 50 recall=0.839 precision=0.198  |  runs: events=  902 runs found=289/310 FN= 21 recall=0.932 precision=0.320
+  target 0.90: segments kept= 1036 FN= 58 recall=0.813 precision=0.243  |  runs: events=  731 runs found=280/310 FN= 30 recall=0.903 precision=0.383
+  target 0.80: segments kept=  768 FN= 77 recall=0.752 precision=0.303  |  runs: events=  576 runs found=262/310 FN= 48 recall=0.845 precision=0.455
+  target 0.70: segments kept=  552 FN=105 recall=0.661 precision=0.371  |  runs: events=  446 runs found=230/310 FN= 80 recall=0.742 precision=0.516
+  target 0.60: segments kept=  379 FN=140 recall=0.548 precision=0.449  |  runs: events=  331 runs found=198/310 FN=112 recall=0.639 precision=0.598
+  target 0.50: segments kept=  280 FN=163 recall=0.474 precision=0.525  |  runs: events=  258 runs found=168/310 FN=142 recall=0.542 precision=0.651
+
+ensemble gnn_all + gnn_all_pre_tuned: held-out average precision 0.535
+  target 0.99: segments kept= 1920 FN= 42 recall=0.865 precision=0.140  |  runs: events= 1304 runs found=299/310 FN= 11 recall=0.965 precision=0.229
+  target 0.98: segments kept= 1744 FN= 45 recall=0.855 precision=0.152  |  runs: events= 1184 runs found=296/310 FN= 14 recall=0.955 precision=0.250
+  target 0.97: segments kept= 1465 FN= 46 recall=0.852 precision=0.180  |  runs: events= 1004 runs found=293/310 FN= 17 recall=0.945 precision=0.292
+  target 0.95: segments kept= 1275 FN= 48 recall=0.845 precision=0.205  |  runs: events=  878 runs found=290/310 FN= 20 recall=0.935 precision=0.330
+  target 0.90: segments kept= 1033 FN= 57 recall=0.816 precision=0.245  |  runs: events=  729 runs found=280/310 FN= 30 recall=0.903 precision=0.384
+  target 0.80: segments kept=  751 FN= 82 recall=0.735 precision=0.304  |  runs: events=  571 runs found=257/310 FN= 53 recall=0.829 precision=0.450
+  target 0.70: segments kept=  562 FN=103 recall=0.668 precision=0.368  |  runs: events=  453 runs found=237/310 FN= 73 recall=0.765 precision=0.523
+  target 0.60: segments kept=  390 FN=135 recall=0.565 precision=0.449  |  runs: events=  342 runs found=201/310 FN=109 recall=0.648 precision=0.588
+  target 0.50: segments kept=  277 FN=162 recall=0.477 precision=0.534  |  runs: events=  254 runs found=173/310 FN=137 recall=0.558 precision=0.681
+
+ensemble gnn_all_tab + gnn_all_pre: held-out average precision 0.521
+  target 0.99: segments kept= 1806 FN= 42 recall=0.865 precision=0.148  |  runs: events= 1218 runs found=301/310 FN=  9 recall=0.971 precision=0.247
+  target 0.98: segments kept= 1639 FN= 44 recall=0.858 precision=0.162  |  runs: events= 1121 runs found=299/310 FN= 11 recall=0.965 precision=0.267
+  target 0.97: segments kept= 1513 FN= 45 recall=0.855 precision=0.175  |  runs: events= 1045 runs found=298/310 FN= 12 recall=0.961 precision=0.285
+  target 0.95: segments kept= 1398 FN= 45 recall=0.855 precision=0.190  |  runs: events=  973 runs found=297/310 FN= 13 recall=0.958 precision=0.305
+  target 0.90: segments kept= 1027 FN= 62 recall=0.800 precision=0.241  |  runs: events=  752 runs found=275/310 FN= 35 recall=0.887 precision=0.366
+  target 0.80: segments kept=  729 FN= 89 recall=0.713 precision=0.303  |  runs: events=  569 runs found=253/310 FN= 57 recall=0.816 precision=0.445
+  target 0.70: segments kept=  559 FN=110 recall=0.645 precision=0.358  |  runs: events=  461 runs found=228/310 FN= 82 recall=0.735 precision=0.495
+  target 0.60: segments kept=  424 FN=135 recall=0.565 precision=0.413  |  runs: events=  368 runs found=202/310 FN=108 recall=0.652 precision=0.549
+  target 0.50: segments kept=  308 FN=163 recall=0.474 precision=0.477  |  runs: events=  278 runs found=171/310 FN=139 recall=0.552 precision=0.615
+
+ensemble gnn_all_tab + gnn_all_pre_tuned: held-out average precision 0.534
+  target 0.99: segments kept= 1788 FN= 43 recall=0.861 precision=0.149  |  runs: events= 1214 runs found=299/310 FN= 11 recall=0.965 precision=0.246
+  target 0.98: segments kept= 1717 FN= 44 recall=0.858 precision=0.155  |  runs: events= 1168 runs found=298/310 FN= 12 recall=0.961 precision=0.255
+  target 0.97: segments kept= 1596 FN= 44 recall=0.858 precision=0.167  |  runs: events= 1086 runs found=298/310 FN= 12 recall=0.961 precision=0.274
+  target 0.95: segments kept= 1348 FN= 49 recall=0.842 precision=0.194  |  runs: events=  943 runs found=292/310 FN= 18 recall=0.942 precision=0.310
+  target 0.90: segments kept= 1066 FN= 64 recall=0.794 precision=0.231  |  runs: events=  777 runs found=278/310 FN= 32 recall=0.897 precision=0.358
+  target 0.80: segments kept=  776 FN= 88 recall=0.716 precision=0.286  |  runs: events=  600 runs found=254/310 FN= 56 recall=0.819 precision=0.423
+  target 0.70: segments kept=  552 FN=115 recall=0.629 precision=0.353  |  runs: events=  454 runs found=224/310 FN= 86 recall=0.723 precision=0.493
+  target 0.60: segments kept=  413 FN=131 recall=0.577 precision=0.433  |  runs: events=  357 runs found=205/310 FN=105 recall=0.661 precision=0.574
+  target 0.50: segments kept=  299 FN=157 recall=0.494 precision=0.512  |  runs: events=  271 runs found=176/310 FN=134 recall=0.568 precision=0.649
+
+ensemble gnn_all_pre + gnn_all_pre_tuned: held-out average precision 0.541
+  target 0.99: segments kept= 1795 FN= 43 recall=0.861 precision=0.149  |  runs: events= 1224 runs found=299/310 FN= 11 recall=0.965 precision=0.244
+  target 0.98: segments kept= 1717 FN= 46 recall=0.852 precision=0.154  |  runs: events= 1174 runs found=296/310 FN= 14 recall=0.955 precision=0.252
+  target 0.97: segments kept= 1588 FN= 48 recall=0.845 precision=0.165  |  runs: events= 1091 runs found=294/310 FN= 16 recall=0.948 precision=0.269
+  target 0.95: segments kept= 1407 FN= 53 recall=0.829 precision=0.183  |  runs: events=  974 runs found=288/310 FN= 22 recall=0.929 precision=0.296
+  target 0.90: segments kept= 1104 FN= 57 recall=0.816 precision=0.229  |  runs: events=  782 runs found=279/310 FN= 31 recall=0.900 precision=0.357
+  target 0.80: segments kept=  800 FN= 73 recall=0.765 precision=0.296  |  runs: events=  607 runs found=266/310 FN= 44 recall=0.858 precision=0.438
+  target 0.70: segments kept=  539 FN=109 recall=0.648 precision=0.373  |  runs: events=  449 runs found=229/310 FN= 81 recall=0.739 precision=0.510
+  target 0.60: segments kept=  400 FN=132 recall=0.574 precision=0.445  |  runs: events=  352 runs found=207/310 FN=103 recall=0.668 precision=0.588
+  target 0.50: segments kept=  290 FN=157 recall=0.494 precision=0.528  |  runs: events=  268 runs found=174/310 FN=136 recall=0.561 precision=0.649
+
+ensemble xgboost + tabpfn + tabicl + gnn + gnn_all + gnn_all_tab + gnn_all_pre + gnn_all_pre_tuned: held-out average precision 0.540
+  target 0.99: segments kept= 1856 FN= 42 recall=0.865 precision=0.144  |  runs: events= 1265 runs found=300/310 FN= 10 recall=0.968 precision=0.237
+  target 0.98: segments kept= 1562 FN= 44 recall=0.858 precision=0.170  |  runs: events= 1074 runs found=299/310 FN= 11 recall=0.965 precision=0.278
+  target 0.97: segments kept= 1426 FN= 44 recall=0.858 precision=0.187  |  runs: events=  998 runs found=298/310 FN= 12 recall=0.961 precision=0.299
+  target 0.95: segments kept= 1290 FN= 47 recall=0.848 precision=0.204  |  runs: events=  909 runs found=296/310 FN= 14 recall=0.955 precision=0.326
+  target 0.90: segments kept=  992 FN= 57 recall=0.816 precision=0.255  |  runs: events=  736 runs found=285/310 FN= 25 recall=0.919 precision=0.387
+  target 0.80: segments kept=  714 FN= 87 recall=0.719 precision=0.312  |  runs: events=  578 runs found=257/310 FN= 53 recall=0.829 precision=0.445
+  target 0.70: segments kept=  527 FN=110 recall=0.645 precision=0.380  |  runs: events=  456 runs found=232/310 FN= 78 recall=0.748 precision=0.509
+  target 0.60: segments kept=  357 FN=142 recall=0.542 precision=0.471  |  runs: events=  330 runs found=196/310 FN=114 recall=0.632 precision=0.594
+  target 0.50: segments kept=  288 FN=160 recall=0.484 precision=0.521  |  runs: events=  272 runs found=179/310 FN=131 recall=0.577 precision=0.658
+
+Run level, F1-optimal threshold chosen on the inner folds (fully automatic path):
+                                                                                                                                                                                                                                                                                                                                model    f1  precision  recall  events  found  inner_f1_mean
+                                                                                                                                                                                                                                                                                                  ensemble tabicl + gnn_all_pre_tuned 0.628      0.553   0.726     407    225          0.617
+                                                                                                                                                                                                                                                                                                 ensemble gnn_all + gnn_all_pre_tuned 0.624      0.595   0.655     341    203          0.612
+                                                                                                                                                                                                                                                                                                        ensemble tabpfn + gnn_all_pre 0.619      0.563   0.687     378    213          0.603
+                                                                                                                                                                                                                                                                                                  ensemble tabpfn + gnn_all_pre_tuned 0.617      0.533   0.732     426    227          0.615
+                                                                                                                                                                                                                                                                                                                          gnn_all_pre 0.615      0.611   0.619     314    192          0.594
+                                                                                                                                                                                                                                                                                                                    gnn_all_pre_tuned 0.614      0.545   0.703     400    218          0.594
+                                                                                                                                                                                                                                                                                                        ensemble tabicl + gnn_all_pre 0.612      0.559   0.677     376    210          0.608
+SELECTED BY INNER FOLDS (J03WMX: ensemble xgboost + tabpfn + tabicl + gnn + gnn_all + gnn_all_tab + gnn_all_pre + gnn_all_pre_tuned, J03WN1: ensemble tabicl + gnn_all_pre, J03WOH: ensemble xgboost + tabpfn + tabicl + gnn + gnn_all + gnn_all_tab + gnn_all_pre + gnn_all_pre_tuned, J03WQQ: ensemble gnn_all + gnn_all_pre_tuned) 0.610      0.559   0.671     372    208            NaN
+                                                                                                                                                                                                                                                                                             ensemble gnn_all_pre + gnn_all_pre_tuned 0.609      0.556   0.674     376    209          0.599
+                                                                                                                                                                                                                                                                                                       ensemble gnn_all + gnn_all_pre 0.604      0.549   0.671     379    208          0.600
+                                                                                                                                                                                                                                                                                                            ensemble tabpfn + gnn_all 0.601      0.540   0.677     389    210          0.609
+                                                                                                                                                                                                                                                                                                            ensemble tabicl + gnn_all 0.601      0.535   0.684     396    212          0.607
+                                                                                                                                                                                                                                   ensemble xgboost + tabpfn + tabicl + gnn + gnn_all + gnn_all_tab + gnn_all_pre + gnn_all_pre_tuned 0.597      0.540   0.668     383    207          0.620
+                                                                                                                                                                                                                                                                                             ensemble gnn_all_tab + gnn_all_pre_tuned 0.596      0.507   0.723     442    224          0.602
+                                                                                                                                                                                                                                                                                                                ensemble tabicl + gnn 0.596      0.527   0.684     402    212          0.590
+                                                                                                                                                                                                                                                                                                     ensemble gnn + gnn_all_pre_tuned 0.593      0.481   0.774     499    240          0.602
+                                                                                                                                                                                                                                                                                                                ensemble tabpfn + gnn 0.591      0.532   0.665     387    206          0.590
+                                                                                                                                                                                                                                                                                                 ensemble xgboost + gnn_all_pre_tuned 0.585      0.487   0.732     466    227          0.611
+                                                                                                                                                                                                                                                                                                       ensemble gnn_all + gnn_all_tab 0.582      0.495   0.706     442    219          0.593
+                                                                                                                                                                                                                                                                                                           ensemble gnn + gnn_all_pre 0.582      0.495   0.706     442    219          0.586
+                                                                                                                                                                                                                                                                                                             ensemble tabpfn + tabicl 0.578      0.514   0.661     399    205          0.577
+                                                                                                                                                                                                                                                                                                        ensemble tabicl + gnn_all_tab 0.578      0.491   0.703     444    218          0.567
+                                                                                                                                                                                                                                                                                                   ensemble gnn_all_tab + gnn_all_pre 0.577      0.480   0.723     467    224          0.590
+                                                                                                                                                                                                                                                                                                       ensemble xgboost + gnn_all_pre 0.576      0.501   0.677     419    210          0.603
+                                                                                                                                                                                                                                                                                                                              gnn_all 0.568      0.500   0.658     408    204          0.577
+                                                                                                                                                                                                                                                                                                                               tabpfn 0.568      0.478   0.700     454    217          0.579
+                                                                                                                                                                                                                                                                                                           ensemble xgboost + gnn_all 0.562      0.466   0.706     470    219          0.593
+                                                                                                                                                                                                                                                                                                        ensemble tabpfn + gnn_all_tab 0.561      0.518   0.613     367    190          0.568
+                                                                                                                                                                                                                                                                                                                               tabicl 0.557      0.500   0.629     390    195          0.573
+                                                                                                                                                                                                                                                                                                           ensemble gnn + gnn_all_tab 0.557      0.464   0.697     466    216          0.580
+                                                                                                                                                                                                                                                                                                               ensemble xgboost + gnn 0.552      0.470   0.671     443    208          0.579
+                                                                                                                                                                                                                                                                                                            ensemble xgboost + tabicl 0.547      0.467   0.661     439    205          0.565
+                                                                                                                                                                                                                                                                                                            ensemble xgboost + tabpfn 0.544      0.434   0.729     521    226          0.567
+                                                                                                                                                                                                                                                                                                                              xgboost 0.541      0.446   0.687     478    213          0.542
+                                                                                                                                                                                                                                                                                                                                  gnn 0.537      0.469   0.629     416    195          0.544
+                                                                                                                                                                                                                                                                                                               ensemble gnn + gnn_all 0.537      0.467   0.632     420    196          0.570
+                                                                                                                                                                                                                                                                                                       ensemble xgboost + gnn_all_tab 0.526      0.452   0.629     431    195          0.554
+                                                                                                                                                                                                                                                                                                                          gnn_all_tab 0.499      0.429   0.597     431    185          0.531
+
+Model chosen by the inner folds per held-out match: {'J03WMX': 'ensemble xgboost + tabpfn + tabicl + gnn + gnn_all + gnn_all_tab + gnn_all_pre + gnn_all_pre_tuned', 'J03WN1': 'ensemble tabicl + gnn_all_pre', 'J03WOH': 'ensemble xgboost + tabpfn + tabicl + gnn + gnn_all + gnn_all_tab + gnn_all_pre + gnn_all_pre_tuned', 'J03WQQ': 'ensemble gnn_all + gnn_all_pre_tuned'}
+Final model for the pipeline (best pooled held-out F1 = cross-validation over all labelled matches): ensemble tabicl + gnn_all_pre_tuned
+

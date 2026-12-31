@@ -1,0 +1,5 @@
+method,gap,events,found,precision,recall,f1,runs_reported_more_than_once,fp_overlapping_run,fp_no_run,best_iou_median
+pre-filter,none,2338,306,0.1309,0.9871,0.2311,129,152,1880,0.5148
+pre-filter,13,1617,306,0.1892,0.9871,0.3176,3,3,1308,0.4894
+final ensemble,none,495,236,0.4768,0.7613,0.5863,52,60,199,0.5091
+final ensemble,13,407,236,0.5799,0.7613,0.6583,3,3,168,0.5294
