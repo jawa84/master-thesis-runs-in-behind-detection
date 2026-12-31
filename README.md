@@ -1,4 +1,4 @@
-# Automated Detection of Runs in Behind from Positional Tracking Data
+# Investigating the Feasibility of Automated Run-in-Behind Detection in Football Based on Spatiotemporal Match Data
   
 ## Overview
  
