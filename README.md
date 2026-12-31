@@ -19,6 +19,8 @@ neural network reaches about 0.65. This reduces the review of a full match to ab
 
 ## Usage
 
+**Only want to detect runs in behind in a new match?** Follow the short guide in [PIPELINE.md](PIPELINE.md).
+
 The trained models are provided, so you can reuse them or train the models yourself:
 
 ```
@@ -42,7 +44,7 @@ The trained models are provided, so you can reuse them or train the models yours
             +---------------+---------------+
                             |
                  7. Follow-up analyses (optional)
-                 8. New match (with saved models: needs only 0-4)
+                 8. New match (with saved models: needs only 0 and 4)
 ```
 
 Do not run `run_all_models.sh` after step 4, unless you want to replace the provided predictions.
@@ -151,7 +153,8 @@ python src_utils/use_trained_models.py      # any environment
 ```
 
 This copies `resources/trained/` to `data/results/`. The scripts load a model that already exists and train it
-otherwise. Steps 2 and 3 are needed in both cases, because the features and candidates are not included.
+otherwise. Steps 1 to 3 are still needed for the reports and analyses, because the features and candidates are not
+included, but not for the pipeline (step 8).
 
 | Provided | Used by |
 |---|---|
@@ -225,11 +228,12 @@ argument (`python error_analysis.py <review.csv>`); its reasons then appear next
 src_pipeline/run_pipeline.sh J03WOY
 ```
 
-Run it after steps 2 to 5, or after steps 2 and 3 with the trained models of step 4. The pipeline uses no labels of the
-new match. It discretizes the match, computes the features, applies both rule sets, scores the candidates with the
-models of `src_pipeline/pipeline_config.json` (trained on the four annotated matches on the first run, then cached in
-`data/results/pipeline/models/`) and writes the proposed runs in behind to `data/results/pipeline/<match>/`. The match
-files must be in `data/datasets/data_idsse/` and its playing directions in `resources/direction_idsse.json`.
+With the saved models, it needs only steps 0 and 4 and the files of the match; without them, run steps 1 to 5 first. The
+pipeline uses no labels of the new match. It discretizes the match, computes the features, applies both rule sets,
+scores the candidates with the models of `src_pipeline/pipeline_config.json` (trained on the four annotated matches on
+the first run, then cached in `data/results/pipeline/models/`) and writes the proposed runs in behind to
+`data/results/pipeline/<match>/`. The match files must be in `data/datasets/data_idsse/` and its playing directions in
+`resources/direction_idsse.json`.
 
 The trajectories of the proposed runs can be plotted next to those of an annotated match with its held-out proposals:
 
