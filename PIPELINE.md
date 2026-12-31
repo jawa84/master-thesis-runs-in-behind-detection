@@ -165,11 +165,3 @@ probably differs from the training data, for example in its units, positions or 
 - The models were trained on four matches of the first and second Bundesliga. Other competitions were not tested.
 - The pipeline keeps a fixed share of the candidates. The number of proposals therefore says little about how many runs
   in behind a match really had.
-
-## Common errors
-
-| Message | Cause |
-|---|---|
-| `Expected 1 file for ... found 0` or `No file matching` | file name or match ID does not follow the pattern in step 3 |
-| `conda environments not found` | set `RIB_CONDA_ENVS` (step 1) |
-| TabPFN tries to download or cannot find its checkpoint | download it once (step 1) |
